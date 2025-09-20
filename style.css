@@ -1,0 +1,135 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(120deg, #4facfe, #00f2fe);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Container with two cards */
+.container {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Card styling */
+.card {
+  background: #fff;
+  width: 320px;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.card h2 {
+  margin: 1rem 0;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+/* Illustration */
+.illustration img {
+  width: 120px;
+  margin-bottom: 10px;
+}
+
+/* Inputs */
+form input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+/* Options row */
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  margin: 10px 0;
+}
+
+.options a {
+  text-decoration: none;
+  color: #1f3fff;
+  font-weight: 500;
+}
+
+/* Buttons */
+.btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin: 10px 0;
+}
+
+.btn.primary {
+  background: #1f3fff;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.btn.primary:hover {
+  background: #0d2ae0;
+}
+
+/* OR Divider */
+.or {
+  margin: 15px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Social login buttons */
+.social-login {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.social-login button {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  background: #eee;
+  transition: 0.2s;
+}
+
+.social-login button:hover {
+  background: #ddd;
+}
+
+/* Bottom text */
+.text {
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+.text a {
+  color: #1f3fff;
+  text-decoration: none;
+  font-weight: 500;
+}
